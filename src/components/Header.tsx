@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Bell, HelpCircle, LogOut, Search } from "lucide-react";
+import { HelpCircle, LogOut } from "lucide-react";
 import PlaceCraftLogo from "../assets/PlaceCraft-logo.png";
 import VerifiedIcon from "../assets/verified-icon.png";
 import { useAuth } from "../context/AuthContext";
