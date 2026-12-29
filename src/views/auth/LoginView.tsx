@@ -52,9 +52,9 @@ const LoginView = () => {
         activeTab,
         ...formData,
       };
-      console.log("Submitting Payload:", payload);
+      // console.log("Submitting Payload:", payload);
       const response = await loginApi(payload);
-      console.log("Login Response: ", response);
+      // console.log("Login Response: ", response);
 
       login(response.data.token, response.data.user);
 

@@ -59,19 +59,19 @@ const Header = () => {
         {/* Right Section: Authenticated Controls vs Quick Support */}
         {isAuthenticated ? (
           <div className="flex items-center gap-4">
-            <div className="relative w-72">
+            {/* <div className="relative w-72">
               <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
               <input
                 type="text"
                 placeholder="Search companies, roles..."
                 className="w-full bg-slate-100 text-sm pl-9 pr-4 py-1.5 rounded-lg border-none outline-none focus:ring-1 focus:ring-gray-400"
               />
-            </div>
+            </div> */}
 
-            <button type="button" className="relative p-2 rounded-lg text-slate-600 hover:bg-slate-100 cursor-pointer">
+            {/* <button type="button" className="relative p-2 rounded-lg text-slate-600 hover:bg-slate-100 cursor-pointer">
               <Bell className="w-5 h-5" />
               <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full" />
-            </button>
+            </button> */}
 
             {/* Profile Menu Dropdown */}
             <div ref={profileMenuRef} className="relative border-l pl-4 border-slate-200">

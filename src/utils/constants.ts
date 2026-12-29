@@ -4,8 +4,8 @@ import type { CareerRoleOption } from "../views/student/CareerManagementView";
 
 export const STUDENT_NAV_ITEMS: INavItem[] = [
   { id: "dashboard", label: "Dashboard", path: "/student/dashboard", icon: LayoutDashboard, badge: null },
-  { id: "drives", label: "Job & Placement Drives", path: "/student/drives", icon: Briefcase, badge: "14 Active" },
-  { id: "applications", label: "My Applications", path: "/student/applications", icon: FileText, badge: "3 In Progress" },
+  { id: "drives", label: "Job & Placement Drives", path: "/student/drives", icon: Briefcase, badge: null },
+  { id: "applications", label: "My Applications", path: "/student/applications", icon: FileText, badge: null },
   { id: "profile", label: "Student Profile & Resume", path: "/student/profile", icon: User, badge: null },
   { id: "career", label: "Career Management", path: "/student/career", icon: GraduationCap, badge: null },
   { id: "learning", label: "Learning Resources", path: "/student/learning", icon: BookOpen, badge: null },
@@ -14,8 +14,8 @@ export const STUDENT_NAV_ITEMS: INavItem[] = [
 export const TPO_NAV_ITEMS: INavItem[] = [
   { id: "tpo-dashboard", label: "TPO Overview", path: "/tpo/dashboard", icon: LayoutDashboard, badge: null },
   { id: "create-drive", label: "Create Drives", path: "/tpo/create-drive", icon: PlusCircle, badge: null },
-  { id: "manage-drives", label: "Manage Drives", path: "/tpo/manage-drives", icon: Briefcase, badge: "8 Live" },
-  { id: "student-approval", label: "Students Approval", path: "/tpo/student-approvals", icon: Users, badge: "1.2k Total" },
+  { id: "manage-drives", label: "Manage Drives", path: "/tpo/manage-drives", icon: Briefcase, badge: null },
+  { id: "student-approval", label: "Students Approval", path: "/tpo/student-approvals", icon: Users, badge: null },
 ];
 
 export const LOGIN_FAQS: IFaqItem[] = [
